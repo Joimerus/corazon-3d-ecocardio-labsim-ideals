@@ -1,0 +1,26 @@
+{
+ "A5": {
+  "pieza": "A5",
+  "QR_mm": 24.2,
+  "IDEALS_mm": 35.2,
+  "LabSim_mm": 26.5,
+  "texto_mm": null,
+  "modulos": 29,
+  "modulo_mm": 0.83,
+  "angulo": 0,
+  "area_negra_mm2": 534.3,
+  "cuerpos_blancos": 1
+ },
+ "B5": {
+  "pieza": "B5",
+  "QR_mm": 24.2,
+  "IDEALS_mm": 24.0,
+  "LabSim_mm": 22.4,
+  "texto_mm": 3.5,
+  "modulos": 29,
+  "modulo_mm": 0.83,
+  "angulo": 0,
+  "area_negra_mm2": 508.6,
+  "cuerpos_blancos": 1
+ }
+}

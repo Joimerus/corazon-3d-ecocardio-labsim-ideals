@@ -1,0 +1,16 @@
+{
+  "title": "Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos",
+  "upload_type": "dataset",
+  "description": "<p>Modelo 3D de corazón a escala 1:1, desmontable por los planos ecocardiográficos (apical 4 y 2 cámaras, paraesternal eje largo y eje corto), impreso en blanco y negro y unido con imanes, para docencia en ecografía clínica. Incluye STL, placas 3MF, cortes 2D, visor 3D, manual de impresión y montaje y scripts. LabSim-IDEALS.</p><p>1:1 disassemblable 3D heart model for teaching echocardiographic views.</p>",
+  "creators": [
+    {"name": "Barreiro López, Jaime", "affiliation": "LabSim-IDEALS"},
+    {"name": "Ramos Valenzuela, Silvia", "affiliation": "LabSim-IDEALS"},
+    {"name": "Zaragoza Vidal, Miguel", "affiliation": "LabSim-IDEALS"}
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "keywords": ["ecocardiografía", "echocardiography", "impresión 3D", "3D printing", "simulación clínica", "clinical simulation", "POCUS", "anatomía cardiaca"],
+  "language": "spa",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.4593739", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}

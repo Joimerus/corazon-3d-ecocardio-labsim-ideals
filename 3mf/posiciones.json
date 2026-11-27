@@ -1,0 +1,82 @@
+{
+ "Placa_A-1": {
+  "A1": {
+   "x": 81.3,
+   "y": 47.1,
+   "girada90": false,
+   "colores": 2
+  },
+  "A2": {
+   "x": 81.5,
+   "y": 140.0,
+   "girada90": false,
+   "colores": 2
+  },
+  "A4": {
+   "x": 78.5,
+   "y": 220.1,
+   "girada90": false,
+   "colores": 2
+  }
+ },
+ "Placa_A-2": {
+  "A3": {
+   "x": 80.8,
+   "y": 39.1,
+   "girada90": false,
+   "colores": 2
+  },
+  "A7": {
+   "x": 80.4,
+   "y": 127.7,
+   "girada90": false,
+   "colores": 2
+  },
+  "A6": {
+   "x": 77.5,
+   "y": 199.9,
+   "girada90": false,
+   "colores": 2
+  },
+  "A5": {
+   "x": 198.3,
+   "y": 77.5,
+   "girada90": true,
+   "colores": 2
+  }
+ },
+ "Placa_B-1": {
+  "B1": {
+   "x": 77.0,
+   "y": 67.3,
+   "girada90": false,
+   "colores": 2
+  },
+  "B4": {
+   "x": 59.4,
+   "y": 181.7,
+   "girada90": false,
+   "colores": 2
+  },
+  "B5": {
+   "x": 171.4,
+   "y": 178.4,
+   "girada90": false,
+   "colores": 2
+  }
+ },
+ "Placa_B-2": {
+  "B2": {
+   "x": 64.7,
+   "y": 63.4,
+   "girada90": false,
+   "colores": 2
+  },
+  "B3": {
+   "x": 65.4,
+   "y": 181.2,
+   "girada90": false,
+   "colores": 2
+  }
+ }
+}

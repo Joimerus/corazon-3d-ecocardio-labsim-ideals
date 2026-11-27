@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "Si usas este modelo, cítalo así. / If you use this model, please cite it as below."
+title: "Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos"
+type: dataset
+version: "4.4"
+date-released: 2026-11-27
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/Joimerus/corazon-3d-ecocardio-mce-ideals"
+url: "https://masterenfermocritico.ub.edu/"
+authors:
+  - family-names: "Barreiro López"
+    given-names: "Jaime"
+    affiliation: "LabSim-IDEALS"
+  - family-names: "Ramos Valenzuela"
+    given-names: "Silvia"
+    affiliation: "LabSim-IDEALS"
+  - family-names: "Zaragoza Vidal"
+    given-names: "Miguel"
+    affiliation: "LabSim-IDEALS"
+  - name: "LabSim-IDEALS"
+keywords:
+  - ecocardiografía
+  - echocardiography
+  - impresión 3D
+  - 3D printing
+  - simulación clínica
+  - clinical simulation
+  - anatomía cardiaca
+  - POCUS
+abstract: >-
+  Modelo 3D de corazón a escala 1:1, desmontable por los planos ecocardiográficos
+  (apical 4 y 2 cámaras, paraesternal eje largo y eje corto), impreso en blanco y negro
+  y unido con imanes, para docencia en ecografía clínica.
+references:
+  - type: article
+    title: "Linking statistical shape models and simulated function in the healthy adult human heart"
+    authors:
+      - family-names: "Rodero"
+        given-names: "Cristobal"
+      - name: "et al."
+    journal: "PLoS Computational Biology"
+    year: 2021
+  - type: data
+    title: "Mean healthy heart mesh (Rodero et al. 2021)"
+    authors:
+      - family-names: "Rodero"
+        given-names: "Cristobal"
+      - name: "et al."
+    doi: "10.5281/zenodo.4593739"

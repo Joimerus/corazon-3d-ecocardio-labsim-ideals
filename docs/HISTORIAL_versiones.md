@@ -2,7 +2,7 @@
 
 ## v4.4 (27/11/2026)
 
-- **Sello oficial LabSim-IDEALS** en la cara de cama de A5 y B5, incrustado en negro y enrasado (0,8 mm): código QR al repositorio (24 mm, 29 × 29 módulos de 0,83 mm) y logotipos de IDEALS y LabSim; en B5, además, «CC BY-NC-SA 4.0». Generado con `scripts/11_sellos.py`; comprobado que el QR se lee cortando el STL final y mirándolo desde fuera.
+- **Sello oficial LabSim-IDEALS** en la cara de cama de A5 y B5, incrustado en negro y enrasado (0,8 mm): código QR al repositorio (24 mm, 29 × 29 módulos de 0,83 mm, corrección de errores L) y logotipos de IDEALS y LabSim; en B5, además, «CC BY-NC-SA 4.0». Generado con `scripts/11_sellos.py`; comprobado que el QR se lee cortando el STL final y mirándolo desde fuera.
 - A5 y B5 pasan a tener parte negra (`A5_negro.stl`, `B5_negro.stl`). La anatomía no cambia: el resto de piezas son idénticas a v4.3.
 - Placas 3MF rehechas desde los STL (`scripts/12_placas_desde_stl.py`), con las mismas posiciones.
 - Licencia cambiada de CC BY 4.0 a **CC BY-NC-SA 4.0**; autoría: Barreiro López, Ramos Valenzuela y Zaragoza Vidal · LabSim-IDEALS.

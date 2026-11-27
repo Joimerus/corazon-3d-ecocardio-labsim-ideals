@@ -29,7 +29,7 @@ LabSim-IDEALS
 
 ## Cómo citarlo
 
-> Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. Disponible en: https://github.com/Joimerus/corazon-3d-ecocardio-mce-ideals
+> Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. Disponible en: https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals
 
 GitHub muestra el botón **«Cite this repository»** con esta cita en APA y BibTeX, porque la información está en [`CITATION.cff`](CITATION.cff). Cuando se publique en Zenodo, la cita incluirá también un DOI.
 

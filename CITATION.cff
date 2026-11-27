@@ -5,7 +5,7 @@ type: dataset
 version: "4.4"
 date-released: 2026-11-27
 license: CC-BY-NC-SA-4.0
-repository-code: "https://github.com/Joimerus/corazon-3d-ecocardio-mce-ideals"
+repository-code: "https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals"
 url: "https://masterenfermocritico.ub.edu/"
 authors:
   - family-names: "Barreiro López"

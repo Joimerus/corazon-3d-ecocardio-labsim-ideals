@@ -108,7 +108,7 @@ El dibujo está en espejo en el archivo para que se lea bien mirando la cara des
 
 **Autores:** Jaime Barreiro López (diseño y coordinación), Silvia Ramos Valenzuela (revisión anatómica y ecográfica, mejora del diseño) y Miguel Zaragoza Vidal (impresión, pruebas de fabricación y montaje). **LabSim-IDEALS.**
 
-**Cita:** Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. https://github.com/Joimerus/corazon-3d-ecocardio-mce-ideals
+**Cita:** Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals
 
 **Licencia:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Se puede imprimir, usar, compartir y modificar citando a los autores; no se puede vender ni usar con fines comerciales, y las versiones modificadas deben compartirse con la misma licencia. Los logotipos de LabSim e IDEALS son marcas de sus titulares y no están incluidos en la licencia.
 

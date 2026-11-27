@@ -9,6 +9,7 @@ from shapely import affinity
 from shapely.prepared import prep
 IN,OUT,LOGOS,URL=sys.argv[1:5]; os.makedirs(OUT,exist_ok=True)
 QRMAX=24.4  # el QR no pasa de ~24 mm: deja sitio a los logos
+QRECC='l'    # correccion L: con esta URL da 29x29 modulos de 0,83 mm (con M serian 33x33 de 0,73 mm)
 DEPTH=0.8        # mm de negro (4 capas de 0,2)
 MINSTROKE=0.5    # trazo negro minimo imprimible (boquilla 0,4)
 EDGE=2.0; MAGCLR=1.5  # margen al borde de la cara y a los alojamientos de imanes
@@ -55,7 +56,7 @@ def logo_geom(path, width_mm, band=0):
     return g
 
 def qr_geom(url, size_mm):
-    q=segno.make(url.upper(),error='m',micro=False); M=np.array(q.matrix,dtype=bool); n=M.shape[0]; s=size_mm/n
+    q=segno.make(url.upper(),error=QRECC,micro=False); M=np.array(q.matrix,dtype=bool); n=M.shape[0]; s=size_mm/n
     sq=[box(j*s,(n-1-i)*s,(j+1)*s,(n-i)*s) for i in range(n) for j in range(n) if M[i,j]]
     return unary_union(sq), n, s
 

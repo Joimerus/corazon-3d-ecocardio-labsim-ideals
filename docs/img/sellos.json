@@ -8,7 +8,7 @@
   "modulos": 29,
   "modulo_mm": 0.83,
   "angulo": 0,
-  "area_negra_mm2": 534.3,
+  "area_negra_mm2": 532.6,
   "cuerpos_blancos": 1
  },
  "B5": {
@@ -20,7 +20,7 @@
   "modulos": 29,
   "modulo_mm": 0.83,
   "angulo": 0,
-  "area_negra_mm2": 508.6,
+  "area_negra_mm2": 506.9,
   "cuerpos_blancos": 1
  }
 }

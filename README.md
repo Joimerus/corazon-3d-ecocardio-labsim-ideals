@@ -1,5 +1,7 @@
 # Corazón eco LabSim-IDEALS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24584810.svg)](https://doi.org/10.5281/zenodo.24584810)
+
 **Modelo 3D de corazón, desmontable y a escala 1:1, para enseñar los planos de la ecocardiografía.** Se imprime en blanco y negro y sus piezas se unen con imanes.
 
 [Català](README.ca.md) · [English](README.en.md) · Versión actual: **v4.4** (27/11/2026)
@@ -29,9 +31,9 @@ LabSim-IDEALS
 
 ## Cómo citarlo
 
-> Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. Disponible en: https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals
+> Barreiro López J, Ramos Valenzuela S, Zaragoza Vidal M. *Corazón eco LabSim-IDEALS: modelo 3D desmontable para la enseñanza de planos ecocardiográficos* (v4.4) [modelo 3D]. LabSim-IDEALS; 2026. doi:10.5281/zenodo.24584810
 
-GitHub muestra el botón **«Cite this repository»** con esta cita en APA y BibTeX, porque la información está en [`CITATION.cff`](CITATION.cff). Cuando se publique en Zenodo, la cita incluirá también un DOI.
+GitHub muestra el botón **«Cite this repository»** con esta cita en APA y BibTeX, porque la información está en [`CITATION.cff`](CITATION.cff). El DOI [10.5281/zenodo.24584810](https://doi.org/10.5281/zenodo.24584810) apunta siempre a la última versión; la v4.4 tiene su propio DOI, [10.5281/zenodo.24584811](https://doi.org/10.5281/zenodo.24584811). Repositorio: https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals
 
 ## Licencia
 

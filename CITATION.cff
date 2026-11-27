@@ -5,6 +5,14 @@ type: dataset
 version: "4.4"
 date-released: 2026-11-27
 license: CC-BY-NC-SA-4.0
+doi: "10.5281/zenodo.24584810"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24584810"
+    description: "Todas las versiones (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24584811"
+    description: "Versión 4.4"
 repository-code: "https://github.com/Joimerus/corazon-3d-ecocardio-labsim-ideals"
 url: "https://masterenfermocritico.ub.edu/"
 authors:
